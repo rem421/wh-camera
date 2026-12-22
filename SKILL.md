@@ -1,0 +1,108 @@
+---
+name: wh-camera
+description: >-
+  Directs unorthodox, cinema-grade camera angles, optical illusions (Vertigo/dolly-zoom,
+  Dutch-tilt ceiling corner, frame-within-a-frame doorway, split-diopter, ground-level
+  ant's-eye, crowd-POV chiaroscuro, tilted aerial diorama), 26 named master presets from
+  ultra-dramatic (Tarantino, Oldboy, Sin City, Berserk, Kubrick, Raimi) to ultra-atmospheric
+  (Mignola, Fan Ho, Caravaggio, Friedrich, Vagabond, Wong Kar-wai, Beksiński, Crewdson),
+  and anti-AI physical exposure/lighting for image-generation prompts (Google Flow, Imagen,
+  Midjourney, Flux, etc.) regardless of art style. Use whenever writing or refining an image,
+  comic panel, campaign recap, or thumbnail prompt so the result looks like intentional human
+  cinematography/illustration rather than generic AI art, or whenever the user invokes wh-camera.
+---
+
+# `wh-camera` — Unorthodox Camera, 26 Master Presets & Anti-AI Exposure
+
+This skill is **art-style agnostic**: it governs **camera placement, lens geometry, spatial blocking, optical illusions, and physical exposure/lighting**. Pair it with whatever rendering style the user wants (grimdark comic ink, oil painting, anime, 35mm photography, pixel art, etc.).
+
+- **Standalone Repository (Visual Showcase & Source of Truth):** `~/dev/wh-camera` (`https://github.com/rem421/wh-camera`)
+- **Live Installed Skill Path:** `~/.gemini/config/skills/wh-camera/`
+
+## 1. Why Most AI Art Looks Like AI (7 Banned Clichés)
+
+Never let an image prompt fall back to statistical defaults. Actively eliminate all 7:
+
+1. **Eye-level flat camera** → Always place the lens unusually high, inches off the ground, wedged in a ceiling corner, inside a pit, behind a shoulder, through a frame/window, or tilted on a Dutch axis.
+2. **Dead-center symmetrical portrait staring at the lens** → Push primary subjects off-center, show characters from behind/profile/cropped close to the edge, or stage candid mid-action poses where nobody poses for the camera.
+3. **"Police lineup" group staging** → Never put 3–5 characters standing side-by-side at the same depth. Distribute them across **3–4 distinct depth planes** with independent, candid actions (one cropped tight in foreground, one midground, one entering a doorway, one slumped in shadow).
+4. **Sourceless ambient "AI glow"** → Anchor every photon to a real physical light source (single candle, muzzle flash, narrow window slit, open doorway rain-light, burning barricade). Commit **35–80% of the frame to real dark shadow**.
+5. **Uniform sharpness & flat depth** → Separate foreground, midground, and background with explicit **atmospheric perspective** (crisp dark foreground → layered haze/smoke → softer faded distance) and optical focal falloff.
+6. **Floating diorama edges** → Ground paths/ledges must extend off the bottom edge right under the viewer's feet, and architectural/environmental frames (rafters, spears, smoke plumes, debris) should break past the 4 corners so the world feels infinite.
+7. **Empty buzzwords** → Never write `"cinematic shot"`, `"epic view"`, `"masterpiece"`, `"8k"`, `"octane render"`, `"volumetric lighting everywhere"`. Describe concrete lens geometry, exact spatial coordinates, and physical light falloff instead.
+
+---
+
+## 2. Five-Step Director's Workflow
+
+Whenever drafting an image prompt, follow these 5 steps in order:
+
+1. **Select a Preset (or Fuse 2)** from the **26 Master Presets** below (load [references/presets.md](./references/presets.md) for exact ready-to-drop English prompt modules, or [references/camera-arsenal.md](./references/camera-arsenal.md) for raw camera mechanics).
+2. **Block 3+ Narrative Depth Planes (unless using an intentional minimalist/negative-space preset like `VAGABOND-SILENCE` or `MIGNOLA-VOID`):**
+   - **Extreme Foreground (Frame Hook / Scale Anchor):** Close-to-lens element (cropped shoulder/weapon, iron bars, rain-streaked glass, open manhole, bare stone under viewer's feet).
+   - **Midground (Primary Action / Tension):** The core dramatic beat, separated by clean negative space from competing elements.
+   - **Background (Secondary Story / Vastness):** Either a contrasting secondary beat or vast atmospheric scale.
+3. **Design Physical Exposure & Color/Value Logic** (load [references/lighting-and-exposure.md](./references/lighting-and-exposure.md)):
+   - Pick **1–2 motivated physical light sources** and state explicitly what drops into deep shadow.
+   - Use **Dual-Zone Color-Temperature Splits**, **Pure Monochrome Value-Contrast Voids**, **Caravaggio Tenebrism**, or **Selective-Color Chiaroscuro**.
+4. **Run the 1-Second Readability & Anatomy Checks:**
+   - **Breathing Gap:** Clean strip of mist/smoke/empty space between colliding silhouettes—no awkward overlap tangents.
+   - **Silhouette Separation:** Subtle lighter mist, backlight, or rim light behind dark heads/shoulders so every key figure traces cleanly.
+   - **Foreground Restraint:** Keep lower foreground darker and lower-contrast than the focal point.
+   - **Strict Directional & Anatomical Locks:** When aiming weapons or crawling/lunging, lock **exact screen-left/screen-right eye alignment** (aiming eye behind scope OPEN, off-eye SHUT—never bulging) and **exact head-to-feet vector** so AI never flips crawl/aim direction.
+5. **Apply Character Reference Hygiene (Google Flow / multi-reference tools):**
+   - Put the cleanest character cutout (transparent PNG or white background) first.
+   - Start with explicit `REFERENCE RULES:` mapping `image 1`, `image 2`, etc., explicitly stating what to strip (e.g., armor/weapons in prison scenes) or ignore if a reference has background clutter.
+
+---
+
+## 3. Quick Index of All 26 Master Presets (`references/presets.md`)
+
+| # | Tier | Preset Name | Signature Look / Vibe | Best For |
+| :-: | :--- | :--- | :--- | :--- |
+| 01 | **Dramatic** | `TARANTINO-GRAVE` | 90° upward POV from inside dark pit/grave/trunk | Captive POV, ambush, opening vault/grave |
+| 02 | **Dramatic** | `SNIPER-SCOPE-REFLECTION` | Oblique long-rifle barrel + smoked-glass scope reflection | Cold sniper shot, army devastation, precision |
+| 03 | **Dramatic** | `OLDBOY-CUTAWAY` | Flat side-profile corridor cross-section | Exhausting chaotic hallway/prison brawl |
+| 04 | **Dramatic** | `SIN-CITY-EXECUTION` | 22° Dutch-tilt monochrome + 1 vivid selective color | Brutal executions, revenge, bloody climax |
+| 05 | **Dramatic** | `KUBRICK-BREAKDOWN` | Rigid symmetrical corridor + downward-head Kubrick stare | Madness, psychological snap, cold menace |
+| 06 | **Dramatic** | `RAIMI-GROUND-RUSH` | 12mm fisheye skimming inches off mud | Charging monster, frantic chase, shock lunge |
+| 07 | **Dramatic** | `UPSIDE-DOWN-DESCENT` | 180° completely inverted world | Warp/Chaos shift, hallucination, sanity break |
+| 08 | **Scale** | `BLAME-MEGASTRUCTURE` | 2% human silhouette vs infinite cyclopean ruins | Ancient under-cities, Chaos fortresses, awe |
+| 09 | **Scale** | `BERSERK-ECLIPSE` | Empty monochrome void + tiny kneeling ledge + white-hot god eyes | Kneeling before gods, pacts, viral thumbnails |
+| 10 | **Scale** | `KUROSAWA-TELEPHOTO-WALL` | 200mm compressed rain + wall of spears/riders | Last stand, encirclement, looming horde |
+| 11 | **Scale** | `AKIRA-SKY-CANYON` | 80° worm's-eye looking up narrow building canyon | Sky-beam, burning towers, crushing scale |
+| 12 | **Scale** | `DIORAMA-CATACLYSM` | 60° tilted aerial isometric + smoke breaking top edge | Burning city, plague map, battle aftermath |
+| 13 | **Thriller** | `VERTIGO-FRACTURE` | Ground-level split-diopter + Vertigo alley stretch | Party fracture, relentless threat vs resolve |
+| 14 | **Thriller** | `DE-PALMA-SPLIT-BETRAYAL` | Vertical shadow split with razor-sharp near + far focus | Hidden dagger, poisoned cup, secret betrayal |
+| 15 | **Thriller** | `THREE-ACT-DOORWAY` | Cropped foreground attacker + midground + oblivious doorway | Backstab while allies walk away, warm vs cold |
+| 16 | **Thriller** | `DIRTY-VOYEUR-OVS` | 35% dark blurred foreground bars/door/shoulder | Eavesdropping, stalking, prison cell peek |
+| 17 | **Thriller** | `KON-SHATTERED-MIRROR` | Distorted truth across broken mirror shards / puddle / blade | Corruption reveal, identity fracture, horror |
+| 18 | **Moody** | `MIGNOLA-VOID` | 70% solid flat black shapes + 1 tiny candle/eye | Crypts, folklore dread, haunted vigils |
+| 19 | **Moody** | `FAN-HO-GEOMETRIC-SLIT` | Razor-sharp diagonal light beam slicing foggy alley | Solitary arrival, poetic noir, quiet tension |
+| 20 | **Moody** | `CARAVAGGIO-TENEBRISM` | 80% velvet blackness + 1 harsh high diagonal light beam | Secret oaths, tending wounds, grim portraits |
+| 21 | **Moody** | `FRIEDRICH-RUCKENFIGUR` | Lone rear silhouette on precipice facing infinite sea of fog | Before battle, grief, cursed horizon, travel |
+| 22 | **Moody** | `VAGABOND-SILENCE` | 85% wind-swept snow/ash/grass negative space | Calm before fatal slash, lonely aftermath |
+| 23 | **Moody** | `WONG-KAR-WAI-RAIN-GLASS` | Exterior peering through rain-streaked glass into warm tavern | Exhausted party rest, melancholy rain night |
+| 24 | **Moody** | `BEKSINSKI-BONE-MIST` | Decaying ossuary monoliths dissolving into dusty ash haze | Chaos wastes, dreamscapes, timeless dread |
+| 25 | **Moody** | `CREWDSON-TWILIGHT-TABLEAU` | Wide cold blue-hour village + 1 warm glowing doorway | Eerie empty town, arrival at dusk, mystery |
+| 26 | **Moody** | `SHADOW-ONLY-TELL` | Off-screen monster told purely via giant wall shadow | Vampire/demon approach, pure horror tease |
+
+---
+
+## 4. Deep References (Load When Needed)
+
+- **All 26 Named Master Presets (with exact copy-paste English modules):** [references/presets.md](./references/presets.md)
+- **20 Raw Unorthodox Camera & Optical Mechanics:** [references/camera-arsenal.md](./references/camera-arsenal.md)
+- **Anti-AI Exposure, Shadow Logic & KBashed Composition Stress-Tests:** [references/lighting-and-exposure.md](./references/lighting-and-exposure.md)
+
+---
+
+## 5. Mandatory Maintenance Rule — Adding New Presets or Camera Techniques
+
+Whenever adding ANY new preset or major camera technique to `wh-camera`, **ALWAYS execute all 5 steps** so the skill and its visual GitHub showcase stay 100% synchronized:
+
+1. **Register the Preset:** Add its full definition and copy-paste English `Camera & Exposure Module` to `references/presets.md` and add a row to the Quick Index table in `SKILL.md` (with the next sequential number `<NN>`).
+2. **Generate a Dedicated 16:9 Showcase Image:** Create `~/dev/wh-camera/assets/presets/<NN>-<preset-slug>.jpg` visually demonstrating the preset's exact camera geometry and exposure (prefer `image-generator` in the unified dark hand-inked showcase style; if image-generation quota is exhausted, generate a clear 1280×720 cinematography storyboard blueprint and mark it for upgrade).
+3. **Document in `~/dev/wh-camera/README.md`:** Add the new preset to the `README.md` quick index AND add its full showcase entry with the embedded preview image (`![<PRESET-NAME>](./assets/presets/<NN>-<preset-slug>.jpg)`), inspiration, mood/best-for summary, and copy-paste prompt module.
+4. **Sync Live Skill & Dotfiles:** Copy updated `SKILL.md` and `references/` between `~/dev/wh-camera/` and `~/.gemini/config/skills/wh-camera/` (keep heavy `assets/` in `~/dev/wh-camera/` so `~/.gemini/config/skills/` and `~/dotfiles` stay lightweight), then run `~/dotfiles/sync.sh --only antigravity`.
+5. **Commit & Push Both Repositories:** Commit and push changes to **`~/dev/wh-camera` (`rem421/wh-camera`)** and **`~/dotfiles` (`rem421/dotfiles`)** (after scanning for accidental secrets/tokens).
