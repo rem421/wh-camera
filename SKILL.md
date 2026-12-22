@@ -3,16 +3,17 @@ name: wh-camera
 description: >-
   Directs unorthodox, cinema-grade camera angles, optical illusions (Vertigo/dolly-zoom,
   Dutch-tilt ceiling corner, frame-within-a-frame doorway, split-diopter, ground-level
-  ant's-eye, crowd-POV chiaroscuro, tilted aerial diorama), 26 named master presets from
-  ultra-dramatic (Tarantino, Oldboy, Sin City, Berserk, Kubrick, Raimi) to ultra-atmospheric
-  (Mignola, Fan Ho, Caravaggio, Friedrich, Vagabond, Wong Kar-wai, Beksiński, Crewdson),
+  ant's-eye, crowd-POV chiaroscuro, tilted aerial diorama), 40 named master presets from
+  ultra-dramatic (Tarantino, Oldboy, Sin City, Berserk, Kubrick, Raimi, Snorricam, Leone)
+  to ultra-atmospheric (Mignola, Fan Ho, Caravaggio, Friedrich, Vagabond, Wong Kar-wai,
+  Beksiński, Crewdson, Noir Venetian slats, Double Exposure, Water-Surface Split, Infrared),
   and anti-AI physical exposure/lighting for image-generation prompts (Google Flow, Imagen,
   Midjourney, Flux, etc.) regardless of art style. Use whenever writing or refining an image,
   comic panel, campaign recap, or thumbnail prompt so the result looks like intentional human
   cinematography/illustration rather than generic AI art, or whenever the user invokes wh-camera.
 ---
 
-# `wh-camera` — Unorthodox Camera, 26 Master Presets & Anti-AI Exposure
+# `wh-camera` — Unorthodox Camera, 40 Master Presets & Anti-AI Exposure
 
 This skill is **art-style agnostic**: it governs **camera placement, lens geometry, spatial blocking, optical illusions, and physical exposure/lighting**. Pair it with whatever rendering style the user wants (grimdark comic ink, oil painting, anime, 35mm photography, pixel art, etc.).
 
@@ -37,7 +38,7 @@ Never let an image prompt fall back to statistical defaults. Actively eliminate 
 
 Whenever drafting an image prompt, follow these 5 steps in order:
 
-1. **Select a Preset (or Fuse 2)** from the **26 Master Presets** below (load [references/presets.md](./references/presets.md) for exact ready-to-drop English prompt modules, or [references/camera-arsenal.md](./references/camera-arsenal.md) for raw camera mechanics).
+1. **Select a Preset (or Fuse 2)** from the **40 Master Presets** below (load [references/presets.md](./references/presets.md) for exact ready-to-drop English prompt modules, or [references/camera-arsenal.md](./references/camera-arsenal.md) for raw camera mechanics).
 2. **Block 3+ Narrative Depth Planes (unless using an intentional minimalist/negative-space preset like `VAGABOND-SILENCE` or `MIGNOLA-VOID`):**
    - **Extreme Foreground (Frame Hook / Scale Anchor):** Close-to-lens element (cropped shoulder/weapon, iron bars, rain-streaked glass, open manhole, bare stone under viewer's feet).
    - **Midground (Primary Action / Tension):** The core dramatic beat, separated by clean negative space from competing elements.
@@ -56,7 +57,7 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 
 ---
 
-## 3. Quick Index of All 26 Master Presets (`references/presets.md`)
+## 3. Quick Index of All 40 Master Presets (`references/presets.md`)
 
 | # | Tier | Preset Name | Signature Look / Vibe | Best For |
 | :-: | :--- | :--- | :--- | :--- |
@@ -86,12 +87,26 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 | 24 | **Moody** | `BEKSINSKI-BONE-MIST` | Decaying ossuary monoliths dissolving into dusty ash haze | Chaos wastes, dreamscapes, timeless dread |
 | 25 | **Moody** | `CREWDSON-TWILIGHT-TABLEAU` | Wide cold blue-hour village + 1 warm glowing doorway | Eerie empty town, arrival at dusk, mystery |
 | 26 | **Moody** | `SHADOW-ONLY-TELL` | Off-screen monster told purely via giant wall shadow | Vampire/demon approach, pure horror tease |
+| 27 | **Dramatic** | `SNORRICAM-PANIC` | Chest-rigged face locked center while world spins in motion blur | Panic attack, berserk rush, curse onset |
+| 28 | **Dramatic** | `LEONE-MEXICAN-STANDOFF` | 2.39:1 low holster/hand huge foreground vs distant rivals | Standoffs, quick-draw duels, western tension |
+| 29 | **Dramatic** | `FISHEYE-PEEPHOLE` | Circular 180° door-peephole distortion bulging visitor | Terrifying knock at door, paranoia, ambush |
+| 30 | **Dramatic** | `WHIP-PAN-IMPACT` | Violent horizontal motion streaks freezing sharp on strike | Blade clash, sudden off-screen ambush |
+| 31 | **Scale** | `FORD-SEARCHERS-THRESHOLD` | 65% pitch-black interior framing 1 bright backlit doorway | Mythic departure, lone survivor, exile |
+| 32 | **Scale** | `EGGERS-BOX-CLAUSTROPHOBIA` | Cramped 1.19:1 tall frame crushing low ceiling/pines onto center | Folk horror, cursed woods, archaic dread |
+| 33 | **Scale** | `SHINKAI-VERTIGO-SKY` | 75% colossal storm/comet sky + tiny bottom-edge horizon figures | Cosmic omens, cataclysms, vast separation |
+| 34 | **Thriller** | `NOIR-VENETIAN-SLATS` | Diagonal shutter/grate light stripes illuminating only 1 eye | Interrogations, scheming, hidden watchers |
+| 35 | **Thriller** | `DOUBLE-EXPOSURE-GHOST` | Second haunting scene blooming inside dark character silhouette | Trauma, inner corruption, prophetic posters |
+| 36 | **Thriller** | `WATER-SURFACE-SPLIT` | Half above misty water + half submerged revealing hidden horror | River ambush, drowned corpses, sea monsters |
+| 37 | **Thriller** | `TILT-SHIFT-GOD-BOARD` | Narrow sharp focus band blurring top/bottom like chess pawns | Gods watching war, cruel fate, street ambush |
+| 38 | **Moody** | `ANAMORPHIC-RAIN-BOKEH` | 2.39:1 backlit downpour, stretched oval bokeh & wet reflections | Brooding rain walk, noir aftermath |
+| 39 | **Moody** | `INFRARED-BONE-WOODS` | 720nm Wood Effect: jet-black sky + ghostly bone-white trees | Fey/Chaos woods, spectral undead marches |
+| 40 | **Moody** | `WES-PLANIMETRIC-DIORAMA` | Strict front-on symmetrical macabre storybook tableau | Cult councils, alchemist labs, eerie stillness |
 
 ---
 
 ## 4. Deep References (Load When Needed)
 
-- **All 26 Named Master Presets (with exact copy-paste English modules):** [references/presets.md](./references/presets.md)
+- **All 40 Named Master Presets (with exact copy-paste English modules):** [references/presets.md](./references/presets.md)
 - **20 Raw Unorthodox Camera & Optical Mechanics:** [references/camera-arsenal.md](./references/camera-arsenal.md)
 - **Anti-AI Exposure, Shadow Logic & KBashed Composition Stress-Tests:** [references/lighting-and-exposure.md](./references/lighting-and-exposure.md)
 
@@ -102,7 +117,8 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 Whenever adding ANY new preset or major camera technique to `wh-camera`, **ALWAYS execute all 5 steps** so the skill and its visual GitHub showcase stay 100% synchronized:
 
 1. **Register the Preset:** Add its full definition and copy-paste English `Camera & Exposure Module` to `references/presets.md` and add a row to the Quick Index table in `SKILL.md` (with the next sequential number `<NN>`).
-2. **Generate a Dedicated 16:9 Showcase Image:** Create `~/dev/wh-camera/assets/presets/<NN>-<preset-slug>.jpg` visually demonstrating the preset's exact camera geometry and exposure (prefer `image-generator` in the unified dark hand-inked showcase style; if image-generation quota is exhausted, generate a clear 1280×720 cinematography storyboard blueprint and mark it for upgrade).
-3. **Document in `~/dev/wh-camera/README.md`:** Add the new preset to the `README.md` quick index AND add its full showcase entry with the embedded preview image (`![<PRESET-NAME>](./assets/presets/<NN>-<preset-slug>.jpg)`), inspiration, mood/best-for summary, and copy-paste prompt module.
+2. **Generate a Dedicated 16:9 Showcase Image (unless the user explicitly asks to skip image generation for now):** Create `~/dev/wh-camera/assets/presets/<NN>-<preset-slug>.jpg` visually demonstrating the preset's exact camera geometry and exposure (prefer `image-generator` in the unified dark hand-inked showcase style; if image-generation quota is exhausted, generate a clear 1280×720 cinematography storyboard blueprint and mark it for upgrade; if explicitly deferred by the user, mark `*(Showcase image pending)*` in `README.md`).
+3. **Document in `~/dev/wh-camera/README.md`:** Add the new preset to the `README.md` quick index AND add its full showcase entry with the embedded preview image (or pending note), inspiration, mood/best-for summary, and copy-paste prompt module.
 4. **Sync Live Skill & Dotfiles:** Copy updated `SKILL.md` and `references/` between `~/dev/wh-camera/` and `~/.gemini/config/skills/wh-camera/` (keep heavy `assets/` in `~/dev/wh-camera/` so `~/.gemini/config/skills/` and `~/dotfiles` stay lightweight), then run `~/dotfiles/sync.sh --only antigravity`.
 5. **Commit & Push Both Repositories:** Commit and push changes to **`~/dev/wh-camera` (`rem421/wh-camera`)** and **`~/dotfiles` (`rem421/dotfiles`)** (after scanning for accidental secrets/tokens).
+6. **Style-Anchor Discipline for Google Flow:** When generating scenes with clean white/transparent character cutouts (`Image 1`), keep prompts tight (~120–180 words) and optionally pair with a gritty dark environment style anchor (`Image 2`) so the generator doesn't flatten the scene into bright cel-shaded comic coloring.

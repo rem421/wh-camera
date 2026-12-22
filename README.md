@@ -1,4 +1,4 @@
-# 🎥 `wh-camera` — Unorthodox Cinematography, 26 Master Presets & Anti-AI Exposure
+# 🎥 `wh-camera` — Unorthodox Cinematography, 40 Master Presets & Anti-AI Exposure
 
 > **Art-style agnostic AI cinematography & visual direction skill** for **Antigravity**, **Google Flow (Imagen / Nano Banana)**, **Midjourney**, and **Flux**.
 > Break out of flat, centered, sourceless "AI slop" by directing the virtual camera with real film, manga, graphic-novel, and fine-art composition presets.
@@ -24,16 +24,16 @@ Then invoke `/wh-camera` in Antigravity, or call any preset directly by name:
 
 ---
 
-## 📑 Quick Navigation — All 26 Master Presets
+## 📑 Quick Navigation — All 40 Master Presets
 
 | Tier | Presets |
 | :--- | :--- |
-| **🔥 Tier 1 — Ultra-Dramatic & Visceral** | [01 `TARANTINO-GRAVE`](#01-tarantino-grave) · [02 `SNIPER-SCOPE-REFLECTION`](#02-sniper-scope-reflection) · [03 `OLDBOY-CUTAWAY`](#03-oldboy-cutaway) · [04 `SIN-CITY-EXECUTION`](#04-sin-city-execution) · [05 `KUBRICK-BREAKDOWN`](#05-kubrick-breakdown) · [06 `RAIMI-GROUND-RUSH`](#06-raimi-ground-rush) · [07 `UPSIDE-DOWN-DESCENT`](#07-upside-down-descent) |
-| **🏔️ Tier 2 — Monumental Scale & Cosmic Dread** | [08 `BLAME-MEGASTRUCTURE`](#08-blame-megastructure) · [09 `BERSERK-ECLIPSE`](#09-berserk-eclipse) · [10 `KUROSAWA-TELEPHOTO-WALL`](#10-kurosawa-telephoto-wall) · [11 `AKIRA-SKY-CANYON`](#11-akira-sky-canyon) · [12 `DIORAMA-CATACLYSM`](#12-diorama-cataclysm) |
-| **🔪 Tier 3 — Psychological Tension & Betrayal** | [13 `VERTIGO-FRACTURE`](#13-vertigo-fracture) · [14 `DE-PALMA-SPLIT-BETRAYAL`](#14-de-palma-split-betrayal) · [15 `THREE-ACT-DOORWAY`](#15-three-act-doorway) · [16 `DIRTY-VOYEUR-OVS`](#16-dirty-voyeur-ovs) · [17 `KON-SHATTERED-MIRROR`](#17-kon-shattered-mirror) |
-| **🌫️ Tier 4 — Ultra-Atmospheric, Moody & Poetic** | [18 `MIGNOLA-VOID`](#18-mignola-void) · [19 `FAN-HO-GEOMETRIC-SLIT`](#19-fan-ho-geometric-slit) · [20 `CARAVAGGIO-TENEBRISM`](#20-caravaggio-tenebrism) · [21 `FRIEDRICH-RUCKENFIGUR`](#21-friedrich-ruckenfigur) · [22 `VAGABOND-SILENCE`](#22-vagabond-silence) · [23 `WONG-KAR-WAI-RAIN-GLASS`](#23-wong-kar-wai-rain-glass) · [24 `BEKSINSKI-BONE-MIST`](#24-beksinski-bone-mist) · [25 `CREWDSON-TWILIGHT-TABLEAU`](#25-crewdson-twilight-tableau) · [26 `SHADOW-ONLY-TELL`](#26-shadow-only-tell) |
+| **🔥 Tier 1 — Ultra-Dramatic & Visceral** | [01 `TARANTINO-GRAVE`](#01-tarantino-grave) · [02 `SNIPER-SCOPE-REFLECTION`](#02-sniper-scope-reflection) · [03 `OLDBOY-CUTAWAY`](#03-oldboy-cutaway) · [04 `SIN-CITY-EXECUTION`](#04-sin-city-execution) · [05 `KUBRICK-BREAKDOWN`](#05-kubrick-breakdown) · [06 `RAIMI-GROUND-RUSH`](#06-raimi-ground-rush) · [07 `UPSIDE-DOWN-DESCENT`](#07-upside-down-descent) · [27 `SNORRICAM-PANIC`](#27-snorricam-panic) · [28 `LEONE-MEXICAN-STANDOFF`](#28-leone-mexican-standoff) · [29 `FISHEYE-PEEPHOLE`](#29-fisheye-peephole) · [30 `WHIP-PAN-IMPACT`](#30-whip-pan-impact) |
+| **🏔️ Tier 2 — Monumental Scale & Cosmic Dread** | [08 `BLAME-MEGASTRUCTURE`](#08-blame-megastructure) · [09 `BERSERK-ECLIPSE`](#09-berserk-eclipse) · [10 `KUROSAWA-TELEPHOTO-WALL`](#10-kurosawa-telephoto-wall) · [11 `AKIRA-SKY-CANYON`](#11-akira-sky-canyon) · [12 `DIORAMA-CATACLYSM`](#12-diorama-cataclysm) · [31 `FORD-SEARCHERS-THRESHOLD`](#31-ford-searchers-threshold) · [32 `EGGERS-BOX-CLAUSTROPHOBIA`](#32-eggers-box-claustrophobia) · [33 `SHINKAI-VERTIGO-SKY`](#33-shinkai-vertigo-sky) |
+| **🔪 Tier 3 — Psychological Tension & Betrayal** | [13 `VERTIGO-FRACTURE`](#13-vertigo-fracture) · [14 `DE-PALMA-SPLIT-BETRAYAL`](#14-de-palma-split-betrayal) · [15 `THREE-ACT-DOORWAY`](#15-three-act-doorway) · [16 `DIRTY-VOYEUR-OVS`](#16-dirty-voyeur-ovs) · [17 `KON-SHATTERED-MIRROR`](#17-kon-shattered-mirror) · [34 `NOIR-VENETIAN-SLATS`](#34-noir-venetian-slats) · [35 `DOUBLE-EXPOSURE-GHOST`](#35-double-exposure-ghost) · [36 `WATER-SURFACE-SPLIT`](#36-water-surface-split) · [37 `TILT-SHIFT-GOD-BOARD`](#37-tilt-shift-god-board) |
+| **🌫️ Tier 4 — Ultra-Atmospheric, Moody & Poetic** | [18 `MIGNOLA-VOID`](#18-mignola-void) · [19 `FAN-HO-GEOMETRIC-SLIT`](#19-fan-ho-geometric-slit) · [20 `CARAVAGGIO-TENEBRISM`](#20-caravaggio-tenebrism) · [21 `FRIEDRICH-RUCKENFIGUR`](#21-friedrich-ruckenfigur) · [22 `VAGABOND-SILENCE`](#22-vagabond-silence) · [23 `WONG-KAR-WAI-RAIN-GLASS`](#23-wong-kar-wai-rain-glass) · [24 `BEKSINSKI-BONE-MIST`](#24-beksinski-bone-mist) · [25 `CREWDSON-TWILIGHT-TABLEAU`](#25-crewdson-twilight-tableau) · [26 `SHADOW-ONLY-TELL`](#26-shadow-only-tell) · [38 `ANAMORPHIC-RAIN-BOKEH`](#38-anamorphic-rain-bokeh) · [39 `INFRARED-BONE-WOODS`](#39-infrared-bone-woods) · [40 `WES-PLANIMETRIC-DIORAMA`](#40-wes-planimetric-diorama) |
 
-> **Note on Showcase Visuals:** Presets `01–12` and `15` feature full dark-fantasy graphic-novel showcase renders; presets `13, 14, 16–26` currently feature custom high-contrast cinematography storyboard blueprints illustrating exact framing, shadow geometry, and light shafts (ready to upgrade 1:1 to full rendered examples using the prompt module under each card).
+> **Note on Showcase Visuals:** Presets `01–12` and `15` feature full dark-fantasy graphic-novel showcase renders; presets `13, 14, 16–26` feature custom high-contrast cinematography storyboard blueprints; presets `27–40` are newly added expansion presets *(showcase images pending)*.
 
 ---
 
@@ -353,6 +353,150 @@ Uncanny, theatrical wide-angle blue-hour twilight tableau (35mm lens): a deserte
 
 ```text
 German Expressionist cast-shadow horror composition: the approaching monster or killer remains completely OFF-SCREEN; only its terrifying, monstrously elongated, distorted pitch-black shadow stretches violently up a damp textured stone wall and stairwell across the frame, swallowing a small, tense foreground character illuminated by a single low flickering candle.
+```
+
+---
+
+## ⚡ Expansion Pack — Presets 27–40 (Kinetic, Experimental & Cinema Classics)
+
+> *Showcase visuals for presets 27–40 are queued for the next render batch; all copy-paste prompt modules are live and ready to use right now.*
+
+### 27. `SNORRICAM-PANIC`
+**Body-Rigged Panic & Spinning World** · *Inspiration: Darren Aronofsky (`Requiem for a Dream`, `Pi`)*
+**Best for:** Sudden panic attacks, berserk frenzy, poison/curse onset, fleeing through chaos. *(Showcase image pending)*
+
+```text
+Body-rigged Snorricam chest-mount perspective (20mm wide lens): the character's frantic, sweat-and-blood-streaked face and upper shoulders stay locked rigidly sharp dead-center in the foreground while the entire surrounding corridor, crowd, and architecture tilt and whip violently backward in dizzying radial motion blur and chaotic diagonal streaks, lit by harsh strobing practical torchlight.
+```
+
+---
+
+### 28. `LEONE-MEXICAN-STANDOFF`
+**Ultra-Wide Holster/Weapon Foreground Cut-In** · *Inspiration: Sergio Leone (`The Good, the Bad and the Ugly`)*
+**Best for:** Mexican standoffs, quick-draw duels, tense confrontations before the first shot. *(Showcase image pending)*
+
+```text
+Ultra-wide 2.39:1 Sergio Leone low hip-height standoff composition (deep focus): filling the extreme lower-left foreground huge and razor-sharp, one duelist's weathered gloved hand hovers tensely inches above a holstered flintlock pistol/sword pommel while across a vast wind-swept dusty plaza in crisp deep focus, two rival figures stand small, motionless, and ready beneath harsh raking late-afternoon shadows.
+```
+
+---
+
+### 29. `FISHEYE-PEEPHOLE`
+**180° Circular Door-Peephole Distortion** · *Inspiration: Thriller Surveillance & 180° Peephole Optics*
+**Best for:** Terrifying visitors knocking at the door, paranoia, monsters at the threshold. *(Showcase image pending)*
+
+```text
+Circular 180-degree extreme fisheye door-peephole perspective framed inside a crushed pitch-black circular vignette: a menacing visitor's face and raised weapon bulge grotesquely large inches from the distorted curved glass at the center while the dim hallway walls and doorway behind them warp steeply into a claustrophobic spherical bubble under a single harsh overhead hallway lamp.
+```
+
+---
+
+### 30. `WHIP-PAN-IMPACT`
+**Kinetic Horizontal Motion-Blur Slash** · *Inspiration: Edgar Wright, Shinichirō Watanabe (`Cowboy Bebop`)*
+**Best for:** Lightning-fast blade clashes, sudden off-screen ambushes, explosive kinetic turns. *(Showcase image pending)*
+
+```text
+Dynamic whip-pan kinetic action frame: violent horizontal speed-blur streaks tear across the background architecture and outer edges as if the camera whipped sideways at breakneck speed, snapping to a razor-sharp frozen focal point right on the explosive collision of [clashing steel blades / sudden lunging strike / impact sparks] in off-center composition.
+```
+
+---
+
+### 31. `FORD-SEARCHERS-THRESHOLD`
+**Pitch-Black Interior Framing Bright Doorway** · *Inspiration: John Ford (`The Searchers`)*
+**Best for:** Mythic departures, lone survivors stepping into fire/wasteland, solemn exile. *(Showcase image pending)*
+
+```text
+Iconic John Ford threshold framing: 65% of the frame is swallowed by the unlit, pitch-black dark interior of a ruined cabin, crypt, or tavern acting as a stark black architectural border around a single tall rectangular open doorway dead-center; standing squarely in the bright backlit threshold, one dark solid silhouette gazes out into a blazing sun-bleached wasteland or burning horizon.
+```
+
+---
+
+### 32. `EGGERS-BOX-CLAUSTROPHOBIA`
+**Cramped Vertical 1.19:1 Folk-Horror Compression** · *Inspiration: Robert Eggers (`The Lighthouse`, `The Witch`)*
+**Best for:** Folk horror, suffocating paranoia, cursed forests, archaic dread. *(Showcase image pending)*
+
+```text
+Oppressive, boxy vertical-weighted folk-horror composition (cramped 1.19:1 / 4:3 antique frame feel with dark pillarbox tension): dead-center rigid portraiture trapped beneath crushing low beamed ceilings or towering dead black pines closing in vertically, lit strictly by one sputtering oil lantern or overcast slate-grey sky with raw, archaic historical-photograph stillness.
+```
+
+---
+
+### 33. `SHINKAI-VERTIGO-SKY`
+**75% Colossal Towering Sky & Tiny Horizon Figures** · *Inspiration: Makoto Shinkai (`Your Name`)*
+**Best for:** Epic omens in the sky, blood-comets, approaching cataclysms, vast separation. *(Showcase image pending)*
+
+```text
+Sweeping vertical-weighted wide panorama where 75% of the frame is dominated by an impossibly towering, hyper-detailed sky filled with colossal backlit storm anvils, a blazing red comet, or a fractured celestial eclipse; tiny silhouetted figures stand anchored along the extreme bottom 15% horizon connected by stark receding leading lines (a ruined stone bridge, cliff road, or long staircase).
+```
+
+---
+
+### 34. `NOIR-VENETIAN-SLATS`
+**Striped Shutter / Grate Shadow Slicing Face** · *Inspiration: Classic Film Noir (`Double Indemnity`, `The Third Man`)*
+**Best for:** Interrogations, noir intrigue, hidden watchers, scheming, moral corruption. *(Showcase image pending)*
+
+```text
+Classic high-contrast Film Noir Venetian-blinds lighting (50mm lens): razor-sharp alternating diagonal stripes of hard cold moonlight and pitch-black shadow cast through wooden window slats or iron cathedral grates slice rhythmically across a darkened room and right across the character's weathered face—aligning one bright sliver of light strictly across their cold, calculating eyes while the rest dissolves into striped darkness.
+```
+
+---
+
+### 35. `DOUBLE-EXPOSURE-GHOST`
+**Surreal Dual-Reality Silhouette Overlay** · *Inspiration: Analog Film Double Exposure*
+**Best for:** Haunted trauma, inner Chaos corruption, prophetic visions, character posters. *(Showcase image pending)*
+
+```text
+Artful analog double-exposure composition blending two layered realities cleanly: the stark dark silhouette and profile of [character] anchors the foreground against clean textured negative space, while inside the dark shadow volume of their cloak, torso, and mind seamlessly blooms a second haunting scene—[a burning battlefield / dead twisted forest / looming demonic silhouette / past betrayal]—merging inner psyche and world in one frame.
+```
+
+---
+
+### 36. `WATER-SURFACE-SPLIT`
+**Half-Above / Half-Below Murky Waterline** · *Inspiration: Split-Dome Underwater & Swamp Horror*
+**Best for:** Hidden monsters lurking beneath calm water, drowned ruins, river ambushes. *(Showcase image pending)*
+
+```text
+Split-level waterline cross-section shot sliced cleanly across the horizontal midline by a rippling, dark water surface: the upper half reveals a grim, misty night pier, lonely rowboat, or rain-lashed swamp above the surface, while simultaneously the murky lower half submerged beneath the waterline reveals terrifying hidden dread—drowned pale corpses, sunken ruins, or a colossal dark leviathan rising silently from the depths right beneath the boat.
+```
+
+---
+
+### 37. `TILT-SHIFT-GOD-BOARD`
+**Narrow Focus-Plane Miniature Warboard** · *Inspiration: Tilt-Shift Architectural & War Photography*
+**Best for:** Pawns of fate, gods watching mortals fight, chaotic ambushes seen as a grim board game. *(Showcase image pending)*
+
+```text
+High oblique tilt-shift optical perspective (45-degree downward angle): a razor-sharp horizontal plane of focus locks tightly onto a single central strip of mortal struggle—soldiers clashing across a burning bridge or crossroads—while both the upper background and lower foreground melt steeply into heavy optical blur, reducing the brutal battle to tiny doomed pieces on a cruel god's chessboard.
+```
+
+---
+
+### 38. `ANAMORPHIC-RAIN-BOKEH`
+**2.39:1 Backlit Downpour & Oval Bokeh** · *Inspiration: Classic Anamorphic Neo-Noir (`Blade Runner`, `Se7en`)*
+**Best for:** Solitary rain-soaked walks, brooding aftermaths, wet cobblestone standoffs. *(Showcase image pending)*
+
+```text
+Ultra-wide 2.39:1 vintage anamorphic cinema frame in torrential night rain: heavy diagonal rain streaks catch harsh backlighting from distant amber lanterns and fires, melting background lights into signature stretched vertical oval bokeh and subtle horizontal light streaks across wet steel armor, reducing the off-center foreground figure to a glossy, rain-drenched backlit silhouette reflected on mirror-wet cobblestones.
+```
+
+---
+
+### 39. `INFRARED-BONE-WOODS`
+**Surreal 720nm Inverted Tonal Nightmare** · *Inspiration: Analog Infrared Film (`Wood Effect`)*
+**Best for:** Fey/Chaos woods, ghostly dreamworlds, spectral undead marches, mythic dread. *(Showcase image pending)*
+
+```text
+Surreal inverted-tone infrared film aesthetic (720nm Wood Effect): the open sky and dark river plunge into absolute jet-black void while dense forest canopies, tall grass, and misty foliage glow an eerie, ghostly bone-white and pale silver, isolating one stark pitch-black cloaked silhouette walking through an uncanny, luminous spectral landscape.
+```
+
+---
+
+### 40. `WES-PLANIMETRIC-DIORAMA`
+**Rigid Symmetrical Dark Storybook Tableau** · *Inspiration: Wes Anderson (`The Grand Budapest Hotel`) Inverted for Grimdark*
+**Best for:** Macabre councils, unsettling alchemist laboratories, cult ritual tables, eerie theatrical stillness. *(Showcase image pending)*
+
+```text
+Strict planimetric front-on architectural composition (camera perfectly perpendicular to the back wall, zero angled convergence, mathematical left-right symmetry): characters and macabre props (specimen jars, candles, weapons, banners) are arranged in unnervingly precise, balanced theatrical order across a flattened storybook diorama, using rigid symmetry and deadpan stillness to make dark, grotesque details feel deeply unsettling.
 ```
 
 ---
