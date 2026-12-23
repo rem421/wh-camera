@@ -3,17 +3,20 @@ name: wh-camera
 description: >-
   Directs unorthodox, cinema-grade camera angles, optical illusions (Vertigo/dolly-zoom,
   Dutch-tilt ceiling corner, frame-within-a-frame doorway, split-diopter, ground-level
-  ant's-eye, crowd-POV chiaroscuro, tilted aerial diorama), 40 named master presets from
-  ultra-dramatic (Tarantino, Oldboy, Sin City, Berserk, Kubrick, Raimi, Snorricam, Leone)
-  to ultra-atmospheric (Mignola, Fan Ho, Caravaggio, Friedrich, Vagabond, Wong Kar-wai,
+  ant's-eye, crowd-POV chiaroscuro, tilted aerial diorama), 60 named master presets from
+  ultra-dramatic (Tarantino, Oldboy, Sin City, Berserk, Kubrick, Raimi, Snorricam, Leone),
+  ultra-atmospheric (Mignola, Fan Ho, Caravaggio, Friedrich, Vagabond, Wong Kar-wai,
   Beksiński, Crewdson, Noir Venetian slats, Double Exposure, Water-Surface Split, Infrared),
-  and anti-AI physical exposure/lighting for image-generation prompts (Google Flow, Imagen,
-  Midjourney, Flux, etc.) regardless of art style. Use whenever writing or refining an image,
-  comic panel, campaign recap, or thumbnail prompt so the result looks like intentional human
-  cinematography/illustration rather than generic AI art, or whenever the user invokes wh-camera.
+  and all-time greatest manga & cinema masterworks (Fujimoto, Sakamoto, Kubo, Ito, Ishida,
+  Murata, Yukimura, Urasawa, Deakins, Lubezki, Tarkovsky, Bergman, Storaro, Bong Joon-ho,
+  Nolan, Fincher, Ridley Scott), and anti-AI physical exposure/lighting for image-generation
+  prompts (Google Flow, Imagen, Midjourney, Flux, etc.) regardless of art style. Use whenever
+  writing or refining an image, comic panel, campaign recap, or thumbnail prompt so the result
+  looks like intentional human cinematography/illustration rather than generic AI art, or
+  whenever the user invokes wh-camera.
 ---
 
-# `wh-camera` — Unorthodox Camera, 40 Master Presets & Anti-AI Exposure
+# `wh-camera` — Unorthodox Camera, 60 Master Presets & Anti-AI Exposure
 
 This skill is **art-style agnostic**: it governs **camera placement, lens geometry, spatial blocking, optical illusions, and physical exposure/lighting**. Pair it with whatever rendering style the user wants (grimdark comic ink, oil painting, anime, 35mm photography, pixel art, etc.).
 
@@ -38,7 +41,7 @@ Never let an image prompt fall back to statistical defaults. Actively eliminate 
 
 Whenever drafting an image prompt, follow these 5 steps in order:
 
-1. **Select a Preset (or Fuse 2)** from the **40 Master Presets** below (load [references/presets.md](./references/presets.md) for exact ready-to-drop English prompt modules, or [references/camera-arsenal.md](./references/camera-arsenal.md) for raw camera mechanics).
+1. **Select a Preset (or Fuse 2)** from the **60 Master Presets** below (load [references/presets.md](./references/presets.md) for exact ready-to-drop English prompt modules, or [references/camera-arsenal.md](./references/camera-arsenal.md) for raw camera mechanics).
 2. **Block 3+ Narrative Depth Planes (unless using an intentional minimalist/negative-space preset like `VAGABOND-SILENCE` or `MIGNOLA-VOID`):**
    - **Extreme Foreground (Frame Hook / Scale Anchor):** Close-to-lens element (cropped shoulder/weapon, iron bars, rain-streaked glass, open manhole, bare stone under viewer's feet).
    - **Midground (Primary Action / Tension):** The core dramatic beat, separated by clean negative space from competing elements.
@@ -57,7 +60,7 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 
 ---
 
-## 3. Quick Index of All 40 Master Presets (`references/presets.md`)
+## 3. Quick Index of All 60 Master Presets (`references/presets.md`)
 
 | # | Tier | Preset Name | Signature Look / Vibe | Best For |
 | :-: | :--- | :--- | :--- | :--- |
@@ -101,12 +104,32 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 | 38 | **Moody** | `ANAMORPHIC-RAIN-BOKEH` | 2.39:1 backlit downpour, stretched oval bokeh & wet reflections | Brooding rain walk, noir aftermath |
 | 39 | **Moody** | `INFRARED-BONE-WOODS` | 720nm Wood Effect: jet-black sky + ghostly bone-white trees | Fey/Chaos woods, spectral undead marches |
 | 40 | **Moody** | `WES-PLANIMETRIC-DIORAMA` | Strict front-on symmetrical macabre storybook tableau | Cult councils, alchemist labs, eerie stillness |
+| 41 | **Manga** | `FUJIMOTO-DEADPAN-ABYSS` | Static symmetrical lineup in infinite pitch-black void | Eldritch horror, uncanny dread, deadpan shock |
+| 42 | **Manga** | `SAKAMOTO-CLIFF-VERTIGO` | Side-mount on sheer wall with 75% plunging drop-off | Extreme altitude vertigo, isolation, ascent |
+| 43 | **Manga** | `SAMURA-BRUSH-CARNAGE` | Off-balance diagonal melee pivot + sweeping ink arcs | Desperate 1-vs-many swordfight, feral chaos |
+| 44 | **Manga** | `KUBO-WHITE-VOID-DROP` | 80% pure-white empty void + sharp solid-black silhouette | Iconic reveal, power flex, editorial punch |
+| 45 | **Manga** | `HAYASHIDA-SLUDGE-ALLEY` | 18mm maximalist industrial pipes, hooks, steam & grime | Underworld slums, dense gritty worldbuilding |
+| 46 | **Manga** | `ITO-SPIRAL-HYPNOSIS` | Clouds, stone & crowd coiled into mathematical spiral | Creeping madness, cursed town, eldritch obsession |
+| 47 | **Manga** | `ISHIDA-INK-FRACTURE` | Split close-up: calm realism vs raw jagged ink shatter | Mental snap, monster awakening, identity break |
+| 48 | **Manga** | `MURATA-HORIZON-SPLIT` | High-altitude planetary curve + shockwave parting clouds | God-tier strike, continent-scale cataclysm |
+| 49 | **Manga** | `YUKIMURA-SHIELD-WALL-CRUSH` | Mud-level upward look through locked splintered shields | Grinding medieval frontline, brutal war realism |
+| 50 | **Manga** | `URASAWA-SHADOW-THRESHOLD` | Ordinary hallway doorframe slicing calm smiling face | Grounded thriller dread, polite psychopath |
+| 51 | **Cinema** | `DEAKINS-FLARE-RUINS` | Midnight ruins lit solely by 1 falling incandescent flare | Night siege, sprinting silhouette, giant shadows |
+| 52 | **Cinema** | `DEAKINS-SICARIO-DUSK` | 100mm telephoto ridge silhouettes descending into black | Covert raid, point of no return, twilight march |
+| 53 | **Cinema** | `LUBEZKI-BREATH-ON-LENS` | 14mm 15cm close-up with breath fog & mud on lens glass | Raw survival melee, visceral deep-focus chaos |
+| 54 | **Cinema** | `TARKOVSKY-FLOODED-ROOM` | Rain falling INSIDE ankle-deep flooded mirror sanctuary | Spiritual grief, dreamlike poetic melancholy |
+| 55 | **Cinema** | `BERGMAN-PERSONA-DUALITY` | Stark monochrome frontal face + overlapping side profile | Split identity, twin dread, mental dominance |
+| 56 | **Cinema** | `STORARO-APOCALYPSE-RIVER` | Eyes-only emerging above fire-lit black mirror river | Silent predator approach, river assassination |
+| 57 | **Cinema** | `BONG-STAIRS-HIERARCHY` | Grand stairs trapping ragged shadow below luminous power | Class/power imbalance, dungeon-to-throne split |
+| 58 | **Cinema** | `NOLAN-FOLDING-CITY` | Street curving 90° straight up into inverted sky wall | Warp/Chaos fold, dream collapse, arcane shock |
+| 59 | **Cinema** | `FINCHER-FLASHLIGHT-CONE` | 85% pitch-black void sliced by 1 dusty lantern/light cone | Catacomb investigation, clue reveal, lurking horror |
+| 60 | **Cinema** | `SCOTT-WHEAT-HAND-GRACE` | Waist-height shallow-DOF hand grazing backlit golden reeds | Bittersweet peace, mourning after war, afterlife |
 
 ---
 
 ## 4. Deep References (Load When Needed)
 
-- **All 40 Named Master Presets (with exact copy-paste English modules):** [references/presets.md](./references/presets.md)
+- **All 60 Named Master Presets (with exact copy-paste English modules):** [references/presets.md](./references/presets.md)
 - **20 Raw Unorthodox Camera & Optical Mechanics:** [references/camera-arsenal.md](./references/camera-arsenal.md)
 - **Anti-AI Exposure, Shadow Logic & KBashed Composition Stress-Tests:** [references/lighting-and-exposure.md](./references/lighting-and-exposure.md)
 
@@ -117,7 +140,7 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 Whenever adding ANY new preset or major camera technique to `wh-camera`, **ALWAYS execute all 5 steps** so the skill and its visual GitHub showcase stay 100% synchronized:
 
 1. **Register the Preset:** Add its full definition and copy-paste English `Camera & Exposure Module` to `references/presets.md` and add a row to the Quick Index table in `SKILL.md` (with the next sequential number `<NN>`).
-2. **Generate a Dedicated 16:9 Showcase Image (unless the user explicitly asks to skip image generation for now):** Create `~/dev/wh-camera/assets/presets/<NN>-<preset-slug>.jpg` visually demonstrating the preset's exact camera geometry and exposure (prefer `image-generator` in the unified dark hand-inked showcase style; if image-generation quota is exhausted, generate a clear 1280×720 cinematography storyboard blueprint and mark it for upgrade; if explicitly deferred by the user, mark `*(Showcase image pending)*` in `README.md`).
+2. **Generate a Dedicated 16:9 Showcase Image (unless the user explicitly asks to skip image generation for now):** Create `~/dev/wh-camera/assets/presets/<NN>-<preset-slug>.jpg` visually demonstrating the preset's exact camera geometry and exposure (prefer `image-generator` in the unified dark hand-inked showcase style; if image-generation quota is exhausted or deferred, mark `*(Showcase image pending)*` in `README.md` (or use verified cinema/art stills if requested — NEVER generate programmatic PIL/SVG diagrams)).
 3. **Document in `~/dev/wh-camera/README.md`:** Add the new preset to the `README.md` quick index AND add its full showcase entry with the embedded preview image (or pending note), inspiration, mood/best-for summary, and copy-paste prompt module.
 4. **Sync Live Skill & Dotfiles:** Copy updated `SKILL.md` and `references/` between `~/dev/wh-camera/` and `~/.gemini/config/skills/wh-camera/` (keep heavy `assets/` in `~/dev/wh-camera/` so `~/.gemini/config/skills/` and `~/dotfiles` stay lightweight), then run `~/dotfiles/sync.sh --only antigravity`.
 5. **Commit & Push Both Repositories:** Commit and push changes to **`~/dev/wh-camera` (`rem421/wh-camera`)** and **`~/dotfiles` (`rem421/dotfiles`)** (after scanning for accidental secrets/tokens).

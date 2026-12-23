@@ -1,4 +1,4 @@
-# `wh-camera` Preset Library — 26 Master Cinema, Manga & Fine-Art Presets
+# `wh-camera` Preset Library — 60 Master Cinema, Manga & Fine-Art Presets
 
 All presets are **art-style agnostic**. Pick one preset (or fuse two, e.g., `MIGNOLA-VOID` + `FAN-HO-GEOMETRIC-SLIT`) and inject its **Camera & Exposure Module** directly into the image prompt.
 
@@ -266,3 +266,134 @@ All presets are **art-style agnostic**. Pick one preset (or fuse two, e.g., `MIG
 - **Vibe:** Macabre council, unsettling alchemist laboratory, cult ritual table, eerie theatrical stillness.
 - **Camera & Exposure Module:**
   > `Strict planimetric front-on architectural composition (camera perfectly perpendicular to the back wall, zero angled convergence, mathematical left-right symmetry): characters and macabre props (specimen jars, candles, weapons, banners) are arranged in unnervingly precise, balanced theatrical order across a flattened storybook diorama, using rigid symmetry and deadpan stillness to make dark, grotesque details feel deeply unsettling.`
+
+
+---
+
+## TIER 6: ALL-TIME GREATEST MANGA MASTERWORKS (Presets 41–50)
+*(Legendary paneling, impossible vertigo, graphic negative space, psychological fracture & visceral ink energy)*
+
+### 41. `FUJIMOTO-DEADPAN-ABYSS` — Static Symmetrical Lineup in Pitch-Black Void
+- **Inspiration:** Tatsuki Fujimoto (*Chainsaw Man* — Darkness Devil, *Fire Punch*).
+- **Vibe:** Eldritch arrival, uncanny stillness, hopeless confrontation with alien/cosmic horror, surreal dread.
+- **Camera & Exposure Module:**
+  > `Static, clinical 35mm wide deadpan symmetrical composition inside an infinite, featureless pitch-black void: a perfectly straight horizontal row of identical, motionless, eerily ritualistic figures or severed silhouettes bisects the exact midline of the frame under flat, sterile overhead light, facing one tiny frozen protagonist anchored near the bottom center—zero motion blur, zero heroic posing, maximum uncanny dread.`
+
+### 42. `SAKAMOTO-CLIFF-VERTIGO` — Sheer Vertical Drop-Off Side-Mount
+- **Inspiration:** Shin'ichi Sakamoto (*The Climber / Kokou no Hito*, *Innocent*).
+- **Vibe:** Extreme physical isolation, sheer alpine/tower vertigo, mortal fragility, obsessive ascent.
+- **Camera & Exposure Module:**
+  > `Vertigo-inducing 20mm horizontal side-mount perspective suspended in mid-air slightly below a lone figure clinging to a sheer vertical ice, stone, or cathedral wall occupying only the leftmost 25% edge of the frame; the remaining 75% drops away into a dizzying, thousands-of-feet-deep sunlit or mist-choked abyss plunging directly behind their dangling boots and whipping cloak, with stark high-altitude wind light.`
+
+### 43. `SAMURA-BRUSH-CARNAGE` — Asymmetrical Explosive Dry-Brush Melee Pivot
+- **Inspiration:** Hiroaki Samura (*Blade of the Immortal*).
+- **Vibe:** Desperate 1-vs-many swordfight, feral survival chaos, raw kinetic slashing momentum.
+- **Camera & Exposure Module:**
+  > `Off-balance, asymmetrical 24mm melee-pivot frame frozen at the exact split-second of violent collision: 4 to 5 attackers collapse inward from opposing diagonal quadrants around one central whirling combatant, bodies and severed momentum twisting sharply into the extreme foreground corners while explosive diagonal slash-arcs, flying fabric, and spray radiate outward from the central steel clash under harsh overcast contrast.`
+
+### 44. `KUBO-WHITE-VOID-DROP` — Blinding Pure-White Negative Space Silhouette Drop
+- **Inspiration:** Tite Kubo (*Bleach*).
+- **Vibe:** Iconic villain/hero reveal, chilling power flex, stark editorial graphic punch, sudden silence.
+- **Camera & Exposure Module:**
+  > `Ultra-stark editorial graphic-impact framing (35mm low angle) deleting the entire background into 80% blinding, pure-white empty negative space: anchored slightly off-center, a single commanding figure rendered in razor-sharp solid-black silhouette and crisp dark geometry towers upward, their fluttering dark cloak, hair, and extended blade slicing bold angular diagonals across the stark white void.`
+
+### 45. `HAYASHIDA-SLUDGE-ALLEY` — Controlled Maximalist Industrial Grime Panorama
+- **Inspiration:** Q Hayashida (*Dorohedoro*, *Dai Dark*).
+- **Vibe:** Filthy underworld markets, cursed industrial slums, oppressive decaying back-alleys, gritty worldbuilding.
+- **Camera & Exposure Module:**
+  > `Ultra-wide 18mm dense maximalist street-level composition packed wall-to-wall across deep foreground, midground, and background planes with dripping rusted pipes, hanging chains, tangled cables, steaming grates, crooked signs, and littered debris; hunched, hulking silhouettes weave through the suffocating industrial clutter beneath flat dingy overcast sky and drifting exhaust steam, maintaining readable focal depth through layered atmospheric haze.`
+
+### 46. `ITO-SPIRAL-HYPNOSIS` — Obsessive Mathematical Spiral Vortex Composition
+- **Inspiration:** Junji Ito (*Uzumaki*).
+- **Vibe:** Creeping madness, cursed town, hypnotic eldritch obsession, reality warping inward.
+- **Camera & Exposure Module:**
+  > `Hypnotic, obsessively detailed spiral-vortex composition (28mm high oblique angle): every environmental texture—coiling storm clouds, swirling river smoke, curved cobblestone rows, twisted dead branches, and bent bystanders—locks into one relentless logarithmic spiral curving tighter and tighter inward toward a single suffocating dark focal eye off-center, lit with eerie flat pale contrast.`
+
+### 47. `ISHIDA-INK-FRACTURE` — Psychological Split-Face Ink Shatter Close-Up
+- **Inspiration:** Sui Ishida (*Tokyo Ghoul*).
+- **Vibe:** Mental snap, inner monster awakening, unbearable grief or torture, identity breaking apart.
+- **Camera & Exposure Module:**
+  > `Tight psychological 85mm close-up splitting the subject's face down an erratic vertical fracture: one half remains razor-sharp, quiet, fragile human realism catching cold directional side-light, while the opposite half disintegrates explosively into raw jagged black ink scratches, drifting ash, negative-space white shards, and violent expressive shadow strokes as their composure shatters.`
+
+### 48. `MURATA-HORIZON-SPLIT` — High-Altitude Planetary Cloud-Sea Parting
+- **Inspiration:** Yusuke Murata (*One-Punch Man*).
+- **Vibe:** God-tier shockwave, cataclysmic magic/weapon discharge, continent-spanning aftermath.
+- **Camera & Exposure Module:**
+  > `Colossal high-altitude 14mm wide panorama showing the gentle curve of the distant horizon beneath an endless ocean of dense towering storm clouds: from one tiny silhouetted figure perched on a crumbling foreground ledge, a single cataclysmic shockwave parts the entire continent-wide cloud deck cleanly down the center into two towering walls of mist, revealing blinding sky and raw light through the split.`
+
+### 49. `YUKIMURA-SHIELD-WALL-CRUSH` — Mud-Level Upward Shield-Wall Clash
+- **Inspiration:** Makoto Yukimura (*Vinland Saga*).
+- **Vibe:** Grinding medieval warfare, claustrophobic frontline crush, brutal historical realism.
+- **Camera & Exposure Module:**
+  > `Visceral mud-level 24mm upward wide-angle buried inches above churned mud directly at the base of a locked medieval shield wall: looking steeply up past mud-caked boots, splintered painted shields, locked iron rims, and blood-slicked thrusting spears toward screaming, rain-lashed warriors pressed shoulder-to-shoulder against an oppressive iron-grey storm sky.`
+
+### 50. `URASAWA-SHADOW-THRESHOLD` — Ordinary Hallway Half-Lit Calm Menace
+- **Inspiration:** Naoki Urasawa (*Monster*, *20th Century Boys*).
+- **Vibe:** Grounded psychological dread, polite psychopath reveal, quiet manipulation, chilling calm.
+- **Camera & Exposure Module:**
+  > `Deceptively ordinary, grounded 50mm eye-level thriller composition inside a dim quiet hallway, staircase landing, or paneled room: a crisp vertical doorway jamb, banister, or frosted glass edge slices directly down the midline of an unnervingly calm, politely smiling antagonist, plunging one half of their face into opaque shadow while the single lit eye gazes quietly off-axis with zero melodrama.`
+
+---
+
+## TIER 7: ALL-TIME GREATEST CINEMA MASTERWORKS (Presets 51–60)
+*(Roger Deakins, Emmanuel Lubezki, Andrei Tarkovsky, Ingmar Bergman, Vittorio Storaro, Bong Joon-ho, Nolan, Fincher & Ridley Scott)*
+
+### 51. `DEAKINS-FLARE-RUINS` — Single Falling Flare Over Midnight Gothic Ruins
+- **Inspiration:** Roger Deakins (*1917*).
+- **Vibe:** Nighttime city siege, desperate sprint through burning rubble, apocalyptic night beauty.
+- **Camera & Exposure Module:**
+  > `Sweeping 28mm night wide shot inside a pitch-black bombed-out gothic town lit strictly by ONE blinding, incandescent white-amber parachute flare drifting high in the night sky: the single harsh descending overhead light casts colossal, rapidly elongating skeletal shadows of ruined arches and broken beams across rain-slicked cobblestones and drifting smoke as one tiny silhouetted figure sprints across the ruin.`
+
+### 52. `DEAKINS-SICARIO-DUSK` — Telephoto Ridge Silhouettes Descending Into Pitch Black
+- **Inspiration:** Roger Deakins (*Sicario*).
+- **Vibe:** Covert raid, crossing the point of no return, solemn doomed march at twilight.
+- **Camera & Exposure Module:**
+  > `Compressed 100mm telephoto dusk-horizon shot: a single-file column of armed figures marches diagonally down a steep, razor-sharp pitch-black hillside ridge directly into absolute shadow swallowing the bottom half of the frame, silhouetted purely as crisp ink-black cutouts against a bleeding, deeply saturated burnt-orange-to-violet twilight sky with zero front fill light.`
+
+### 53. `LUBEZKI-BREATH-ON-LENS` — 14mm Ultra-Close Immersive Breath & Mud on Glass
+- **Inspiration:** Emmanuel Lubezki (*The Revenant*, *Children of Men*).
+- **Vibe:** Raw survival desperation, freezing brutal melee, zero barrier between viewer and carnage.
+- **Camera & Exposure Module:**
+  > `Hyper-immersive handheld 14mm ultra-wide close-up placed barely 15 centimeters from a gasping, blood-streaked, frost-rimed face off-center in the foreground: warm vaporized breath condensation, tiny rain droplets, and mud speckles cling physically to the front glass of the lens while chaotic, brutal wilderness combat unfolds simultaneously in razor-sharp deep focus across the winter forest behind.`
+
+### 54. `TARKOVSKY-FLOODED-ROOM` — Rain Falling Inside Flooded Mirror Sanctuary
+- **Inspiration:** Andrei Tarkovsky (*Stalker*, *Mirror*).
+- **Vibe:** Haunting spiritual grief, ruined holy ground, dreamlike poetic melancholy, time standing still.
+- **Camera & Exposure Module:**
+  > `Static, meditative 35mm wide tableau inside a crumbling stone sanctuary flooded ankle-deep with still, pitch-black mirror-water reflecting a pale overcast sky through a collapsed roof: fine rain falls steadily directly INSIDE the ruined chamber, peppering the dark water with concentric ripples around one motionless solitary figure standing beside mossy masonry and drifting mist.`
+
+### 55. `BERGMAN-PERSONA-DUALITY` — Stark Monochrome Frontal-Plus-Profile Double Portrait
+- **Inspiration:** Ingmar Bergman & Sven Nykvist (*Persona*).
+- **Vibe:** Split identity, twin/doppelgänger dread, intimate psychological domination, parasite mind.
+- **Camera & Exposure Module:**
+  > `Stark, surgical high-contrast monochrome 85mm intimate close-up double-portrait against a flat shadow void: the foreground subject stares straight frontal into the lens with half their face plunged in crisp velvet shadow, while a second figure stands inches behind them in razor-sharp side profile so their silhouettes, cheekbones, and shadows overlap into one haunting, merged dual-identity frame.`
+
+### 56. `STORARO-APOCALYPSE-RIVER` — Eyes-Only Emerging Above Black Fire-Lit Mirror Water
+- **Inspiration:** Vittorio Storaro & Francis Ford Coppola (*Apocalypse Now*).
+- **Vibe:** Silent assassination approach, predator rising from darkness, primal river horror.
+- **Camera & Exposure Module:**
+  > `Waterline 50mm predator close-up skimming flat along a pitch-black glass-smooth river at night: ONLY the mud-and-ash-smeared eyes, furrowed brow, and crown of a silent warrior rise barely inches above the dark mirror surface, while the black water below reflects flickering orange firelight, drifting swamp haze, and glowing embers from the burning shore ahead.`
+
+### 57. `BONG-STAIRS-HIERARCHY` — Architectural Vertical Class & Power Split
+- **Inspiration:** Bong Joon-ho (*Parasite*).
+- **Vibe:** Oppressive power imbalance, master vs prisoner, dungeon-to-throne hierarchy, trapped rage.
+- **Camera & Exposure Module:**
+  > `Precision-blocked 28mm wide architectural interior sliced diagonally by a towering stone staircase or stark vertical level change: trapped in cramped, damp, low-ceilinged greenish shadow at the bottom third stands the ragged desperate subordinate, while high above in the luminous, spacious upper frame an immaculate, untouchable power figure looks coldly down along the rigid diagonal barrier separating their worlds.`
+
+### 58. `NOLAN-FOLDING-CITY` — 90-Degree Gravity-Defying Folding Street Horizon
+- **Inspiration:** Christopher Nolan (*Inception*).
+- **Vibe:** Warp/Chaos reality folding, dreamscape collapse, arcane cataclysm, impossible architecture.
+- **Camera & Exposure Module:**
+  > `Mind-bending 18mm ultra-wide surreal architectural perspective: an ordinary cobblestone street extending straight ahead from beneath the viewer smoothly curves 90 degrees upward into the sky like a giant rolling wave, folding entire blocks of crooked houses, gothic arches, and spires into an inverted vertical city wall looming directly overhead above one tiny motionless foreground silhouette.`
+
+### 59. `FINCHER-FLASHLIGHT-CONE` — 85% Pitch-Black Void Sliced by One Dusty Light Cone
+- **Inspiration:** David Fincher (*Se7en*, *Zodiac*).
+- **Vibe:** Forensic horror discovery, catacomb investigation, creeping unseen predator, claustrophobic dread.
+- **Camera & Exposure Module:**
+  > `Suffocating, ultra-dark 35mm investigative frame where 85% of the canvas dissolves into impenetrable pitch-black void: ONE narrow, razor-sharp volumetric cone of light from a shuttered iron lantern or flashlight slices diagonally through heavy hanging dust motes and damp basement air, illuminating ONLY a single horrifying detail, bloodstained clue, or half-glimpsed lurking silhouette at the beam's tip.`
+
+### 60. `SCOTT-WHEAT-HAND-GRACE` — Waist-Height Gliding Hand Grazing Tall Sunlit Field
+- **Inspiration:** Ridley Scott (*Gladiator*).
+- **Vibe:** Bittersweet afterlife/homecoming, quiet mourning after war, fleeting peace before death.
+- **Camera & Exposure Module:**
+  > `Poetic waist-height 50mm shallow-depth-of-field tracking frame positioned tightly behind a scarred, weathered or armored hand drifting gently through the tips of tall swaying golden wheat or pale ash-reeds: soft late-afternoon low-sun backlight turns the waving stalks and floating pollen luminous gold against a misty distant horizon, leaving the distant home or battlefield gently out of focus.`
