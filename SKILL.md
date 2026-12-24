@@ -23,9 +23,9 @@ This skill is **art-style agnostic**: it governs **camera placement, lens geomet
 - **Standalone Repository (Visual Showcase & Source of Truth):** `~/dev/wh-camera` (`https://github.com/rem421/wh-camera`)
 - **Live Installed Skill Path:** `~/.gemini/config/skills/wh-camera/`
 
-## 1. Why Most AI Art Looks Like AI (7 Banned Clichés)
+## 1. Why Most AI Art Looks Like AI (9 Banned Clichés)
 
-Never let an image prompt fall back to statistical defaults. Actively eliminate all 7:
+Never let an image prompt fall back to statistical defaults. Actively eliminate all 9:
 
 1. **Eye-level flat camera** → Always place the lens unusually high, inches off the ground, wedged in a ceiling corner, inside a pit, behind a shoulder, through a frame/window, or tilted on a Dutch axis.
 2. **Dead-center symmetrical portrait staring at the lens** → Push primary subjects off-center, show characters from behind/profile/cropped close to the edge, or stage candid mid-action poses where nobody poses for the camera.
@@ -34,6 +34,8 @@ Never let an image prompt fall back to statistical defaults. Actively eliminate 
 5. **Uniform sharpness & flat depth** → Separate foreground, midground, and background with explicit **atmospheric perspective** (crisp dark foreground → layered haze/smoke → softer faded distance) and optical focal falloff.
 6. **Floating diorama edges** → Ground paths/ledges must extend off the bottom edge right under the viewer's feet, and architectural/environmental frames (rafters, spears, smoke plumes, debris) should break past the 4 corners so the world feels infinite.
 7. **Empty buzzwords** → Never write `"cinematic shot"`, `"epic view"`, `"masterpiece"`, `"8k"`, `"octane render"`, `"volumetric lighting everywhere"`. Describe concrete lens geometry, exact spatial coordinates, and physical light falloff instead.
+8. **Dual-altitude scale collapse & "tiny mage on a pointy rock" cliché** → Never mash two incompatible camera altitudes into one frame (e.g., an orbital planetary horizon combined with a character perched on a foreground cliff ledge — it produces a fake Escher diorama). Commit to ONE physically true camera altitude, and avoid the generic `"tiny silhouetted figure on a crumbling pointy ledge"` fantasy trope unless deliberately invoking `FRIEDRICH-RUCKENFIGUR`.
+9. **Fake vintage postcard borders & muddy washed-out blacks** → In Nano Banana / Imagen prompts, NEVER write `"weathered vintage paper grain"`, `"parchment"`, or `"muted watercolor wash"` — they trigger rounded antique cream frames around the edges and crush deep shadows into dull dusty beige. Always specify **full-bleed edge-to-edge framing (zero border, zero frame)** with **heavy pitch-black ink shadows and punchy high-contrast lighting**.
 
 ---
 
@@ -111,7 +113,7 @@ Whenever drafting an image prompt, follow these 5 steps in order:
 | 45 | **Manga** | `HAYASHIDA-SLUDGE-ALLEY` | 18mm maximalist industrial pipes, hooks, steam & grime | Underworld slums, dense gritty worldbuilding |
 | 46 | **Manga** | `ITO-SPIRAL-HYPNOSIS` | Clouds, stone & crowd coiled into mathematical spiral | Creeping madness, cursed town, eldritch obsession |
 | 47 | **Manga** | `ISHIDA-INK-FRACTURE` | Split close-up: calm realism vs raw jagged ink shatter | Mental snap, monster awakening, identity break |
-| 48 | **Manga** | `MURATA-HORIZON-SPLIT` | High-altitude planetary curve + shockwave parting clouds | God-tier strike, continent-scale cataclysm |
+| 48 | **Manga** | `MURATA-HORIZON-SPLIT` | Low 14mm radial shockwave tunnel tearing storm clouds open | God-tier strike, cataclysmic blast, kinetic scale |
 | 49 | **Manga** | `YUKIMURA-SHIELD-WALL-CRUSH` | Mud-level upward look through locked splintered shields | Grinding medieval frontline, brutal war realism |
 | 50 | **Manga** | `URASAWA-SHADOW-THRESHOLD` | Ordinary hallway doorframe slicing calm smiling face | Grounded thriller dread, polite psychopath |
 | 51 | **Cinema** | `DEAKINS-FLARE-RUINS` | Midnight ruins lit solely by 1 falling incandescent flare | Night siege, sprinting silhouette, giant shadows |

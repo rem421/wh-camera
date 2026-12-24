@@ -616,13 +616,13 @@ Tight psychological 85mm close-up splitting the subject's face down an erratic v
 ---
 
 ### 48. `MURATA-HORIZON-SPLIT`
-**High-Altitude Planetary Cloud-Sea Parting** · *Inspiration: Yusuke Murata (`One-Punch Man`)*
-**Best for:** God-tier shockwave, cataclysmic magic/weapon discharge, continent-spanning aftermath.
+**Low-Angle Radial Shockwave Tunnel Parting the Sky** · *Inspiration: Yusuke Murata (`One-Punch Man` — Serious Punch cloud split)*
+**Best for:** God-tier shockwave, cataclysmic strike, atmospheric pressure tearing the heavens open.
 
 ![MURATA-HORIZON-SPLIT](./assets/presets/48-murata-horizon-split.jpg)
 
 ```text
-Colossal high-altitude 14mm wide panorama showing the gentle curve of the distant horizon beneath an endless ocean of dense towering storm clouds: from one tiny silhouetted figure perched on a crumbling foreground ledge, a single cataclysmic shockwave parts the entire continent-wide cloud deck cleanly down the center into two towering walls of mist, revealing blinding sky and raw light through the split.
+Extreme low-angle 14mm wide shockwave-vortex perspective positioned inches above a shattered flat stone causeway directly behind one compact combatant's planted boots, looking straight down a violently hollowed-out cylindrical blast tunnel ripped clean through a colossal wall of dark storm clouds: towering shredded cloud-walls curl inward overhead like a collapsing hurricane cathedral, streaked with razor-sharp radial wind ribbons, flying debris, and blinding incandescent light roaring out of the distant vanishing point while violent blast pressure whips the striker's cloak flat backward—commit to ONE physically coherent altitude (either ground-level looking INTO the radial cloud vortex, OR pure orbital view with zero foreground cliff; never mash both together).
 ```
 
 ---
